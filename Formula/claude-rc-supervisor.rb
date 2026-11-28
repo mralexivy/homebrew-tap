@@ -1,8 +1,8 @@
 class ClaudeRcSupervisor < Formula
   desc "Keep every `claude rc` (Remote Control) server alive on a Mac (unofficial)"
   homepage "https://github.com/mralexivy/claude-rc-supervisor"
-  url "https://github.com/mralexivy/claude-rc-supervisor/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "24efd964a89841e3576d7a459b6b064518a400b76b7f5489d78b26fd1213c1d4"
+  url "https://github.com/mralexivy/claude-rc-supervisor/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "5a251dc8f055e0c8c9c78804002eafb044f3816a3189ee118e1d86b7d5885fd8"
   license "MIT"
 
   depends_on :macos
